@@ -1,0 +1,4 @@
+SIMULATED model. No network, no API key.
+text   : ''
+finish : tool_calls
+pending: GetShippingStatus

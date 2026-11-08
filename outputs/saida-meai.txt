@@ -1,0 +1,5 @@
+SIMULATED model. No network, no API key.
+audit: model call 1, tools offered: 1
+audit: model call 2, tools offered: 1
+meai  : Simulated summary: order 1042 has 3 items, total 349.90 USD. Shipping: In transit, ETA 2 days.
+model calls: 2

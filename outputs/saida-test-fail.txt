@@ -1,0 +1,6 @@
+PipelineTests.Audit_sees_every_model_round_trip [FAIL]
+  Failed PipelineTests.Audit_sees_every_model_round_trip [14 ms]
+   Assert.Equal() Failure: Values differ
+Expected: 2
+Actual:   1
+Failed!  - Failed:     1, Passed:     4, Skipped:     0, Total:     5, Duration: 695 ms

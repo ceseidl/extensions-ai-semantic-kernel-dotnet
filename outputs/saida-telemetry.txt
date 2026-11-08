@@ -1,0 +1,6 @@
+SIMULATED model. No network, no API key.
+span  : chat
+  gen_ai.response.finish_reasons = ["stop"]
+  gen_ai.response.model = simulated-model
+  gen_ai.usage.input_tokens = 28
+  gen_ai.usage.output_tokens = 24

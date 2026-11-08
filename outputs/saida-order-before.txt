@@ -1,0 +1,3 @@
+SIMULATED model. No network, no API key.
+audit: model call 1, tools offered: 1
+real model calls: 2
